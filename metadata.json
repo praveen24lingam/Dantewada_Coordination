@@ -1,0 +1,7 @@
+{
+  "name": "District Rural Health Management System (DRHMS)",
+  "description": "A resilient, offline-first digital infrastructure for district-level public health monitoring, field worker coordination, and emergency escalation in low-connectivity rural environments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
